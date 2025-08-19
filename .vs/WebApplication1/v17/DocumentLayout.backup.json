@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\dotNet\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\authorization\\permissionbasedauthorizationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\authorization\\permissionbasedauthorizationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\authorization\\checkpermissionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\authorization\\checkpermissionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\authentication\\basicauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\authentication\\basicauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\controllers\\authenticationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\authenticationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\data\\userpermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\data\\userpermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\data\\permisson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\data\\permisson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\attachmentoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\attachmentoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\middlewares\\ratelimitingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\middlewares\\ratelimitingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\middlewares\\profilingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\middlewares\\profilingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\controllers\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\filter\\logsensetiveactionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\filter\\logsensetiveactionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|e:\\dotnet\\webapplication1\\webapplication1\\filter\\logactivityfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282255D3-62A7-4EED-A03A-8A39403F2500}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\filter\\logactivityfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PermissionBasedAuthorizationFilter.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Authorization\\PermissionBasedAuthorizationFilter.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Authorization\\PermissionBasedAuthorizationFilter.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Authorization\\PermissionBasedAuthorizationFilter.cs",
+              "RelativeToolTip": "WebApplication1\\Authorization\\PermissionBasedAuthorizationFilter.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA6wBoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T09:17:37.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CheckPermissionAttribute.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Authorization\\CheckPermissionAttribute.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Authorization\\CheckPermissionAttribute.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Authorization\\CheckPermissionAttribute.cs",
+              "RelativeToolTip": "WebApplication1\\Authorization\\CheckPermissionAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T09:16:52.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "WebApplication1\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T08:59:58.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthenticationRequest.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Controllers\\AuthenticationRequest.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\AuthenticationRequest.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Controllers\\AuthenticationRequest.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\AuthenticationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:21:28.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\UsersController.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwB8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:18:50.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ProductsController.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAiwEgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T10:05:26.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwBwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T10:03:28.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\appsettings.json",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "WebApplication1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-15T09:24:59.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Data\\User.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Data\\User.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Data\\User.cs",
+              "RelativeToolTip": "WebApplication1\\Data\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T08:40:48.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebApplication1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-21T08:06:57.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BasicAuthenticationHandler.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Authentication\\BasicAuthenticationHandler.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Authentication\\BasicAuthenticationHandler.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Authentication\\BasicAuthenticationHandler.cs",
+              "RelativeToolTip": "WebApplication1\\Authentication\\BasicAuthenticationHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvy4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T09:24:22.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserPermission.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Data\\UserPermission.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Data\\UserPermission.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Data\\UserPermission.cs",
+              "RelativeToolTip": "WebApplication1\\Data\\UserPermission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T08:40:48.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Permisson.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Data\\Permisson.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Data\\Permisson.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Data\\Permisson.cs",
+              "RelativeToolTip": "WebApplication1\\Data\\Permisson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T08:42:22.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AttachmentOptions.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\AttachmentOptions.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\AttachmentOptions.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\AttachmentOptions.cs",
+              "RelativeToolTip": "WebApplication1\\AttachmentOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T09:44:09.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\JwtOptions.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\JwtOptions.cs",
+              "RelativeToolTip": "WebApplication1\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:10:55.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WebApplication1\\appsettings.Development.json",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\appsettings.Development.json",
+              "RelativeToolTip": "WebApplication1\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-21T08:08:52.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RateLimitingMiddleware.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Middlewares\\RateLimitingMiddleware.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Middlewares\\RateLimitingMiddleware.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Middlewares\\RateLimitingMiddleware.cs",
+              "RelativeToolTip": "WebApplication1\\Middlewares\\RateLimitingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T12:10:58.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProfilingMiddleware.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Middlewares\\ProfilingMiddleware.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Middlewares\\ProfilingMiddleware.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Middlewares\\ProfilingMiddleware.cs",
+              "RelativeToolTip": "WebApplication1\\Middlewares\\ProfilingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T11:51:35.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Data\\Product.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Data\\Product.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Data\\Product.cs",
+              "RelativeToolTip": "WebApplication1\\Data\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T08:59:58.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LogActivityFilter.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Filter\\LogActivityFilter.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Filter\\LogActivityFilter.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Filter\\LogActivityFilter.cs",
+              "RelativeToolTip": "WebApplication1\\Filter\\LogActivityFilter.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwB4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T06:23:50.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ConfigController.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Controllers\\ConfigController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ConfigController.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Controllers\\ConfigController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ConfigController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:42:00.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LogSensetiveActionAttribute.cs",
+              "DocumentMoniker": "E:\\dotNet\\WebApplication1\\WebApplication1\\Filter\\LogSensetiveActionAttribute.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Filter\\LogSensetiveActionAttribute.cs",
+              "ToolTip": "E:\\dotNet\\WebApplication1\\WebApplication1\\Filter\\LogSensetiveActionAttribute.cs",
+              "RelativeToolTip": "WebApplication1\\Filter\\LogSensetiveActionAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T07:40:41.951Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
